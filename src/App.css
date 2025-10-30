@@ -1,0 +1,121 @@
+.container {
+  background-color: #bbedc1;
+  padding: 20px;
+  margin: 10px;
+  border: 5px solid #017317;
+}
+
+.header {
+  background-color: #add8e6;
+  padding: 20px;
+  margin: 10px;
+  border: 5px solid #000ef8;
+  display: flex;
+}
+
+.header-container {
+  background-color: #ffd5b3;
+  padding: 20px;
+  margin: 10px;
+  border: 5px solid #fa766c;
+  height: 100px;
+  flex: 1;
+}
+
+.header-container2 {
+  background-color: #ffd5b3;
+  /* match padding with the side header containers so columns are symmetric */
+  padding: 20px;
+  margin: 10px;
+  border: 5px solid #fa766c;
+  height: 100px;
+  flex: 1;
+  display: flex;
+  justify-content: center; /* center the name badge horizontally */
+  align-items: center; /* center vertically */
+}
+
+.header-container2-content {
+  background-color: #ffb8c4;
+  padding: 10px;
+  margin: 2px;
+  border: 5px solid #fd041b;
+  height: 80px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* layout for the combined first/last name badge in the header */
+.header-name-badge {
+  display: flex;
+  gap: 12px;
+  align-items: stretch;
+  /* allow the badge to grow and occupy the center column */
+  flex: 1 1 auto;
+  justify-content: stretch;
+}
+.header-name-badge .header-container2-content {
+  /* let the two name boxes share the available center space equally */
+  flex: 1 1 0;
+  /* make them taller and give more internal space */
+  height: auto;
+  padding: 18px 10px;
+  font-size: 36px;
+}
+
+.body {
+  display: flex;
+}
+
+.body-container {
+  background-color: #ffb3b5;
+  padding: 20px;
+  margin: 10px;
+  border: 5px solid #a2252a;  
+  flex: 1;
+  height: 300px;
+}
+
+.body-container2 {
+  flex: 1;
+  height: 300px;
+}
+
+.body-container2-content {
+  background-color: #ffb3b5;
+  padding: 20px;
+  margin: 10px;
+  border: 5px solid #a2252a;  
+  height: 145px;
+}
+
+.footer-container1 {
+  background-color: #dfd9fd;
+  padding: 20px;
+  margin: 2px;
+  border: 5px solid #5b5eb5;
+  flex: 5;
+  height: 100px;
+}
+
+.footer-container2 {
+  background-color: #ffd5b3;
+  padding: 20px;
+  margin: 2px;
+  border: 5px solid #fa766c;
+  flex: 2;
+  height: 100px;
+}
+
+.footer {
+  background-color: #add8e6;
+  padding: 5px;
+  margin: 10px;
+  border: 5px solid #000ef8;
+  display: flex;
+}
